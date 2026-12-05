@@ -42,7 +42,9 @@ Software Engineer & AI Workflow Developer with **7+ years of experience at Endav
 
 ### 📰 Press, Media & Profile Dossier
 - **Báo Thanh Niên (Trong mắt tôi):** *Cõng bạn đến trường* — Carrying a classmate with a disability to university lectures at An Giang University.
+
 <p><img src="./press-cong-ban-den-truong.jpg" alt="Cõng bạn đến trường — Báo Thanh Niên" width="340" /></p>
+
 - **Báo An Giang:** [Thanh niên tình nguyện thời kỹ thuật số](https://baoangiang.com.vn/thanh-nien-tinh-nguyen-thoi-ky-thuat-so-a236526.html)
 - **Báo An Giang:** [Sinh viên làm thêm](https://baoangiang.com.vn/sinh-vien-lam-them-a226790.html)
 - **Profile & Introduction Dossier:** [View Introduction Document (Google Drive)](https://drive.google.com/file/d/1a6HCR1lWnjlL4K9vbHwbgXV5tXIhXwOa/view)
