@@ -28,17 +28,21 @@ Software Engineer & AI Workflow Developer with **7+ years of experience at Endav
 ---
 
 ### 📌 Featured Public Projects
-| Project | Tech | Description |
-| :--- | :--- | :--- |
-| [**mekong-english-ai**](https://github.com/ndkhanhit/mekong-english-ai) | TypeScript | AI-powered English learning platform tailored to local An Giang educational materials |
-| [**kien-hai-smarttour-hyper**](https://github.com/ndkhanhit/kien-hai-smarttour-hyper) | HTML / Web | Smart tourism web portal & interactive preview for Kien Hai SmartTour (Hon Son Island) |
-| [**mekong-rice-ai-fund**](https://github.com/ndkhanhit/mekong-rice-ai-fund) | HTML / Web | Mekong Rice AI — Agricultural AI & grant proposal review portal |
-| [**pulse-board**](https://github.com/ndkhanhit/pulse-board) | JavaScript | Personal real-time metrics, telemetry, and status dashboard |
-| [**khanhnguyen-portfolio**](https://github.com/ndkhanhit/khanhnguyen-portfolio) | JavaScript | Personal software engineer portfolio website |
+| Project | Tech | Description | Live Demo |
+| :--- | :--- | :--- | :--- |
+| [**mekong-english-ai**](https://github.com/ndkhanhit/mekong-english-ai) | TypeScript | AI-powered English learning platform tailored to local An Giang educational materials | Full-Stack App |
+| [**kien-hai-smarttour-hyper**](https://github.com/ndkhanhit/kien-hai-smarttour-hyper) | HTML / Web | Smart tourism web portal & interactive preview for Kien Hai SmartTour (Hon Son Island) | [Live Demo](https://ndkhanhit.github.io/kien-hai-smarttour-hyper/) |
+| [**mekong-rice-ai-fund**](https://github.com/ndkhanhit/mekong-rice-ai-fund) | HTML / Web | Mekong Rice AI — Agricultural AI & grant proposal review portal | [Live Demo](https://ndkhanhit.github.io/mekong-rice-ai-fund/) |
+| [**pulse-board**](https://github.com/ndkhanhit/pulse-board) | JavaScript | Personal real-time metrics, telemetry, and status dashboard | [Live Demo](https://ndkhanhit.github.io/pulse-board/) |
+| [**khanhnguyen-portfolio**](https://github.com/ndkhanhit/khanhnguyen-portfolio) | JavaScript | Personal software engineer portfolio website | [Live Demo](https://ndkhanhit.github.io/khanhnguyen-portfolio/) |
+
+**More Live Demos:** [LPK Group](https://ndkhanhit.github.io/lpk-group-corporate-web/) · [Tran Gia Workshop](https://ndkhanhit.github.io/trangia-workshop-web/) · [An Tin Packaging](https://ndkhanhit.github.io/antin-packaging-corporate-web/)
 
 ---
 
 ### 📰 Press, Media & Profile Dossier
+- **Báo Thanh Niên (Trong mắt tôi):** *Cõng bạn đến trường* — Carrying a classmate with a disability to university lectures at An Giang University.
+<p><img src="./press-cong-ban-den-truong.jpg" alt="Cõng bạn đến trường — Báo Thanh Niên" width="340" /></p>
 - **Báo An Giang:** [Thanh niên tình nguyện thời kỹ thuật số](https://baoangiang.com.vn/thanh-nien-tinh-nguyen-thoi-ky-thuat-so-a236526.html)
 - **Báo An Giang:** [Sinh viên làm thêm](https://baoangiang.com.vn/sinh-vien-lam-them-a226790.html)
 - **Profile & Introduction Dossier:** [View Introduction Document (Google Drive)](https://drive.google.com/file/d/1a6HCR1lWnjlL4K9vbHwbgXV5tXIhXwOa/view)
@@ -46,6 +50,7 @@ Software Engineer & AI Workflow Developer with **7+ years of experience at Endav
 ---
 
 ### 📫 Connect With Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-khanhnguyen--portfolio-1F2937?style=for-the-badge&logo=githubpages&logoColor=white)](https://ndkhanhit.github.io/khanhnguyen-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-khanhnguyen--it-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khanhnguyen-it/)
 [![Facebook](https://img.shields.io/badge/Facebook-duykhanhit15-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/duykhanhit15)
 [![Email](https://img.shields.io/badge/Email-ndkhanh484886%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ndkhanh484886@gmail.com)
