@@ -30,13 +30,24 @@ Software Engineer & AI Workflow Developer with **7+ years of experience at Endav
 ### 📌 Featured Public Projects
 | Project | Tech | Description |
 | :--- | :--- | :--- |
-| [**mekong-english-ai**](https://github.com/ndkhanhit/mekong-english-ai) | TypeScript | AI-powered English learning platform tailored to local An Giang learning materials |
-| [**kien-hai-smarttour-hyper**](https://github.com/ndkhanhit/kien-hai-smarttour-hyper) | HTML / Web | Smart tourism portal & interactive preview for Kien Hai SmartTour (Hon Son Island) |
+| [**mekong-english-ai**](https://github.com/ndkhanhit/mekong-english-ai) | TypeScript | AI-powered English learning platform tailored to local An Giang educational materials |
+| [**kien-hai-smarttour-hyper**](https://github.com/ndkhanhit/kien-hai-smarttour-hyper) | HTML / Web | Smart tourism web portal & interactive preview for Kien Hai SmartTour (Hon Son Island) |
 | [**mekong-rice-ai-fund**](https://github.com/ndkhanhit/mekong-rice-ai-fund) | HTML / Web | Mekong Rice AI — Agricultural AI & grant proposal review portal |
-| [**pulse-board**](https://github.com/ndkhanhit/pulse-board) | JavaScript | Personal real-time metrics and status dashboard |
-| [**website**](https://github.com/ndkhanhit/website) | JavaScript | Personal software engineer portfolio website |
+| [**pulse-board**](https://github.com/ndkhanhit/pulse-board) | JavaScript | Personal real-time metrics, telemetry, and status dashboard |
+| [**khanhnguyen-portfolio**](https://github.com/ndkhanhit/khanhnguyen-portfolio) | JavaScript | Personal software engineer portfolio website |
+
+---
+
+### 📰 Press, Media & Profile Dossier
+- **Báo An Giang:** [Thanh niên tình nguyện thời kỹ thuật số](https://baoangiang.com.vn/thanh-nien-tinh-nguyen-thoi-ky-thuat-so-a236526.html)
+- **Báo An Giang:** [Sinh viên làm thêm](https://baoangiang.com.vn/sinh-vien-lam-them-a226790.html)
+- **Profile & Introduction Dossier:** [View Introduction Document (Google Drive)](https://drive.google.com/file/d/1a6HCR1lWnjlL4K9vbHwbgXV5tXIhXwOa/view)
 
 ---
 
 ### 📫 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-khanhnguyen--it-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khanhnguyen-it/)
+[![Facebook](https://img.shields.io/badge/Facebook-duykhanhit15-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/duykhanhit15)
+[![Email](https://img.shields.io/badge/Email-ndkhanh484886%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ndkhanh484886@gmail.com)
+
+- **Phone / Zalo:** `0857 484 886`
