@@ -33,8 +33,7 @@ Software Engineer & AI Workflow Developer with **7+ years of experience at Endav
 | [**mekong-english-ai**](https://github.com/ndkhanhit/mekong-english-ai) | TypeScript | AI-powered English learning platform tailored to local An Giang educational materials | [Live Demo](https://mekong-english-aii.vercel.app/) |
 | [**kien-hai-smarttour-hyper**](https://github.com/ndkhanhit/kien-hai-smarttour-hyper) | HTML / Web | Smart tourism web portal & interactive preview for Kien Hai SmartTour (Hon Son Island) | [Live Demo](https://ndkhanhit.github.io/kien-hai-smarttour-hyper/) |
 | [**mekong-rice-ai-fund**](https://github.com/ndkhanhit/mekong-rice-ai-fund) | HTML / Web | Mekong Rice AI — Agricultural AI & grant proposal review portal | [Live Demo](https://ndkhanhit.github.io/mekong-rice-ai-fund/) |
-| [**pulse-board**](https://github.com/ndkhanhit/pulse-board) | JavaScript | Personal real-time metrics, telemetry, and status dashboard | [Live Demo](https://ndkhanhit.github.io/pulse-board/) |
-| [**khanhnguyen-portfolio**](https://github.com/ndkhanhit/khanhnguyen-portfolio) | JavaScript | Personal software engineer portfolio website | [Live Demo](https://ndkhanhit.github.io/khanhnguyen-portfolio/) |
+| [**khanhnguyen-portfolio**](https://github.com/ndkhanhit/khanhnguyen-portfolio) | JavaScript | Personal software engineer portfolio website | [Live Demo](https://duykhanh.cv/) |
 
 **More Live Demos:** [LPK Group](https://ndkhanhit.github.io/lpk-group-corporate-web/) · [Tran Gia Workshop](https://ndkhanhit.github.io/trangia-workshop-web/) · [An Tin Packaging](https://ndkhanhit.github.io/antin-packaging-corporate-web/)
 
